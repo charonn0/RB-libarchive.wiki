@@ -1,3 +1,5 @@
+## Warning: This project is in its early stages. Expect bugs, incomplete features, and API changes.
+
 ## Introduction
 [libarchive](https://www.libarchive.org/) is a cross-platform multi-format archive and compression library. **RB-libarchive** is a libarchive [binding](http://en.wikipedia.org/wiki/Language_binding) for Realbasic and Xojo ("classic" framework) projects. Library binaries for various platforms are available, or can be built from source. 
 
