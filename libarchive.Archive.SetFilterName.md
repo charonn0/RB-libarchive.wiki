@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Sets the name of the compression filter. This name is used in subsequent calls to SetFilterOption() (and similar methods) of subclasses.
+Sets the name of the compression filter. This name is used in subsequent calls to `SetFilterOption()` (and similar methods) of subclasses.
