@@ -1,0 +1,9 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Archive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive).Close
+
+## Method Signature
+```xojo
+ Protected Sub Constructor()
+```
+
+## Remarks
+Raises an exception if libarchive is not available at runtime.
