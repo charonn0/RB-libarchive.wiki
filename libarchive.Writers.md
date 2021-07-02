@@ -7,7 +7,7 @@
 
 ## Remarks
 
-Contains subclasses of `ArchiveWriter` that implement specific archive formats.
+Contains subclasses of [ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter) that implement specific archive formats.
 
 ## Classes
 
