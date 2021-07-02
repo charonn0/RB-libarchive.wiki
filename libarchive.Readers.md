@@ -7,7 +7,7 @@
 
 ## Remarks
 
-Contains subclasses of `ArchiveReader` that implement specific archive formats.
+Contains subclasses of [ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader) that implement specific archive formats.
 
 ## Classes
 
