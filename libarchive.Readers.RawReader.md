@@ -1,13 +1,13 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).RARReader
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).RawReader
 
 ## Class Declaration
 ```xojo
- Protected Class RARReader
+ Protected Class RawReader
  Inherits libarchive.ArchiveReader
 ```
 
 ## Remarks
-This class is a specialized subclass of the [ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader) class for reading `.rar` archives.
+This class is a specialized subclass of the [ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader) class for reading raw compressed streams.
 
 ## Events
 * [ExtractProgress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ExtractProgress)
@@ -15,7 +15,7 @@ This class is a specialized subclass of the [ArchiveReader](https://github.com/c
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
-* [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RARReader.Constructor)
+* [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader.Constructor)
 * [MoveNext](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.MoveNext)
 
 
