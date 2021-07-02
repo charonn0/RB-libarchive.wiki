@@ -1,4 +1,4 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Archive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive).Close
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Archive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive).Constructor
 
 ## Method Signature
 ```xojo
