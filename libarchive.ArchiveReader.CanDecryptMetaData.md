@@ -2,7 +2,7 @@
 
 ## Property declaration
 ```xojo
-CanDecryptMetaData As Boolean
+ Dim CanDecryptMetaData As Boolean
 ```
 
 ## Remarks
