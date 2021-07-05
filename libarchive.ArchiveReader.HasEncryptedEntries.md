@@ -1,0 +1,9 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).HasEncryptedEntries
+
+## Property declaration
+```xojo
+ Dim HasEncryptedEntries As Boolean
+```
+
+## Remarks
+Returns the `True` if libarchve has detected at least one encrypted entry so far.
