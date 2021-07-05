@@ -19,4 +19,4 @@ Returns `True` on success. Check [ArchiveReader.LastError](https://github.com/ch
 Sets an option for the specified compression filter. Must be called before the archive is opened. 
 
 ## See also
-* [ArchiveReader.SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFilter)
+* [ArchiveReader.SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFilter)
