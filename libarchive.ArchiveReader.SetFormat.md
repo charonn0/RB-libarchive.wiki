@@ -14,4 +14,4 @@
 Sets the archive format. Must be called before the archive is opened.
 
 ## See also
-* [ArchiveReader.SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFormatOption)
+* [ArchiveReader.SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFormatOption)
