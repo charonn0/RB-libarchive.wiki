@@ -24,4 +24,4 @@ Returns `True` on success. Check [ArchiveReader.LastError](https://github.com/ch
 Reads bytes from the archive and writes them to the specified object or descriptor.
 
 ## See also
-* [ArchiveReader.ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.ReadEntryDataBlock)
+* [ArchiveReader.ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryDataBlock)
