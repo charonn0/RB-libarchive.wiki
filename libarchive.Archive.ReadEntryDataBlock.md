@@ -1,0 +1,30 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).ReadEntryDataBlock
+
+## Method Signatures
+```xojo
+ Protected Function ReadEntryDataBlock(ByRef Block As MemoryBlock, ByRef Offset As UInt64) As UInt32
+ Protected Function ReadEntryDataBlock(Count As UInt32) As MemoryBlock
+```
+
+## Parameters
+### `ReadEntryDataBlock(ByRef MemoryBlock, ByRef UInt64)`
+|Name|Type|Comment|
+|----|----|-------|
+|Block|`MemoryBlock`|A MemoryBlock reference that will be updated to point to the data block.|
+|Offset|`UInt64`|A `UInt64` reference that will be updated to reflect the file offset of the block.|
+
+### `ReadEntryData(UInt32)`
+|Name|Type|Comment|
+|----|----|-------|
+|Count|`UInt32`|The number of bytes to read from the entry.|
+
+## Return value
+The version that accepts a MemoryBlock reference returns the length of the block.
+
+The version that accepts a count of bytes returns a MemoryBlock containing up to the requested number of bytes.
+
+## Remarks
+Reads bytes from the archive into memory.
+
+## See also
+* [ArchiveReader.ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.ReadEntryData)
