@@ -28,3 +28,4 @@ Reads bytes from the archive into memory.
 
 ## See also
 * [ArchiveReader.ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryData)
+* [ArchiveReader.SkipEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SkipEntryData)
