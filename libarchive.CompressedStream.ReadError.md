@@ -1,0 +1,12 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream).ReadError
+
+## Method Signature
+```xojo 
+ Function ReadError() As Boolean
+```
+
+## Return value
+Returns `True` if libarchive reports an error.
+
+## See also
+* [CompressedStream.WriteError](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.WriteError)

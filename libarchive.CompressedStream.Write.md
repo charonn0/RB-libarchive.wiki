@@ -1,0 +1,17 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream).Write
+
+## Method Signature
+```xojo 
+ Sub Write(Text As String)
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Text|String|The data to be compressed|
+
+## Remarks
+Writes `Text` to the compressed stream. 
+
+## See also
+* [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Create)

@@ -1,0 +1,47 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream).Open
+
+## Method Signature
+```xojo 
+ Shared Function Open(Input As FolderItem, Compressor As libarchive.CompressionType) As libarchive.CompressedStream
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Input|FolderItem|The existing compressed stream to open|
+|Compressor|CompressionType|The compression filter to use.|
+
+## Return value
+A new instance of CompressedStream, or Nil on error
+
+## Remarks
+Opens an existing compressed file for decompression.
+
+## Example
+This example demonstrates how to use the `CompressedStream.Open` and `CompressedStream.Create` shared methods to read and write a gzip-compressed text file on the user's desktop.
+
+```xojo
+  Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
+  Dim gzipstream As libarchive.CompressedStream
+  
+  ' Create the file and then the compression stream
+  gzipstream = libarchive.CompressedStream.Create(outfile, libarchive.CompressionType.GZip)
+  For i As Integer = 0 To 9
+    gzipstream.Write("This text will be compressed using gzip!")
+  Next
+  gzipstream.Close()
+  
+  ' Open the file as a decompression stream
+  gzipstream = libarchive.CompressedStream.Open(outfile, libarchive.CompressionType.GZip)
+  Dim s As String
+  Do Until gzipstream.EOF
+    s = gzipstream.Read(1024 * 64)
+  Loop
+  gzipstream.Close
+  
+  MsgBox(s)
+  ```
+
+## See also
+* [CompressedStream.Read](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Read)
+* [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Create)

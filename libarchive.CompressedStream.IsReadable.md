@@ -1,0 +1,12 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream).IsReadable
+
+## Property declaration
+```xojo 
+ Dim IsReadable As Boolean
+```
+
+## Remarks
+Returns True if the stream is in decompression mode.
+
+## See also
+* [CompressedStream.IsWriteable](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.IsWriteable)
