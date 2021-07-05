@@ -25,3 +25,4 @@ Reads bytes from the archive and writes them to the specified object or descript
 
 ## See also
 * [ArchiveReader.ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryDataBlock)
+* [ArchiveReader.SkipEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SkipEntryData)
