@@ -1,0 +1,13 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).CurrentEntry
+
+## Property declaration
+```xojo
+ Dim CurrentEntry As libarchive.ArchiveEntry
+```
+
+## Remarks
+Returns the currently selected entry in the archive.
+
+## See also
+* [ArchiveReader.MoveNext](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.MoveNext)
+* [ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry) class

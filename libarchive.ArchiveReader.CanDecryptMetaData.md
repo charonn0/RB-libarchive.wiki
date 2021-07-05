@@ -1,0 +1,9 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).CanDecryptMetaData
+
+## Property declaration
+```xojo
+ Dim CanDecryptMetaData As Boolean
+```
+
+## Remarks
+Returns the `True` if libarchve can decrypt this archive.
