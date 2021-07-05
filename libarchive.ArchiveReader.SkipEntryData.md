@@ -12,5 +12,5 @@ Returns `True` on success. Check [ArchiveReader.LastError](https://github.com/ch
 Skips the entire entry without reading it.
 
 ## See also
-* [ArchiveReader.ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.ReadEntryData)
-* [ArchiveReader.ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.ReadEntryDataBlock)
+* [ArchiveReader.ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryData)
+* [ArchiveReader.ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryDataBlock)
