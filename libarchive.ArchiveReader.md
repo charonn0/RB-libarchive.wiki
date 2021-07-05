@@ -20,7 +20,7 @@ This class is the common ancestor for all archive readers. It provides a generic
 ## Protected Methods
 These methods are available to subclasses.
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Constructor)
-* [Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Constructor)
+* [Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Open)
 * [ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryData)
 * [ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryDataBlock)
 * [SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFilter)
