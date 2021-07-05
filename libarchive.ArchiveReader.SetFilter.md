@@ -14,4 +14,4 @@
 Sets the compression type. Must be called before the archive is opened.
 
 ## See also
-* [ArchiveReader.SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFilterOption)
+* [ArchiveReader.SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFilterOption)
