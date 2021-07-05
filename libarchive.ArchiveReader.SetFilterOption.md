@@ -1,0 +1,22 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).SetFilterOption
+
+## Method Signature
+```xojo
+ Protected Function SetFilterOption(FilterModule As String, OptionName As String, OptionValue As String) As Boolean
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|FilterModule|`String`|The filter module to set an option for. For example `"bzip2"`.|
+|OptionName|`String`|The filter option to set. For example `"compression-level"`.|
+|OptionValue|`String`|The option value to set. For example `"9"`.|
+
+## Return value
+Returns `True` on success. Check [ArchiveReader.LastError](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.LastError) if this method returns `False`.
+
+## Remarks
+Sets an option for the specified compression filter. Must be called before the archive is opened. 
+
+## See also
+* [ArchiveReader.SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFilter)
