@@ -14,4 +14,4 @@
 Writes `Text` to the compressed stream. 
 
 ## See also
-* [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Create)
+* [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Create)

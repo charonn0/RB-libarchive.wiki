@@ -18,5 +18,5 @@ The decompressed data.
 This method reads from the compressed stream. 
 
 ## See also
-* [CompressedStream.EOF](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.EOF)
-* [CompressedStream.Open](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Open)
+* [CompressedStream.EOF](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.EOF)
+* [CompressedStream.Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Open)

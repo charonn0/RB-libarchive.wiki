@@ -9,4 +9,4 @@
 Returns `True` if libarchive reports an error.
 
 ## See also
-* [CompressedStream.WriteError](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.WriteError)
+* [CompressedStream.WriteError](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.WriteError)

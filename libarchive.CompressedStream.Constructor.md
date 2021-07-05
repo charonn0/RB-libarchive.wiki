@@ -21,6 +21,6 @@
 ## Remarks
 Constructs a CompressedStream from `Engine` and `Source`/`Destination` parameters. 
 
-Protected constructors are for advanced users with special cases. If that's not you then you probably want the [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Create) and [CompressedStream.Open](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Open) shared methods instead.
+Protected constructors are for advanced users with special cases. If that's not you then you probably want the [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Create) and [CompressedStream.Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Open) shared methods instead.
 
 To use the protected constructors create a custom subclass of `CompressedStream` and use the [Super](http://docs.xojo.com/Super) keyword (i.e. `Super.Constructor()`). 

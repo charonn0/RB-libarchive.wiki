@@ -43,5 +43,5 @@ This example demonstrates how to use the `CompressedStream.Open` and `Compressed
   ```
 
 ## See also
-* [CompressedStream.Read](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Read)
-* [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Create)
+* [CompressedStream.Read](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Read)
+* [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Create)

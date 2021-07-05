@@ -9,4 +9,4 @@
 Returns True if the stream is in compression mode.
 
 ## See also
-* [CompressedStream.IsReadable](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.IsReadable)
+* [CompressedStream.IsReadable](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.IsReadable)

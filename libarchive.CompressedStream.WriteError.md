@@ -9,4 +9,4 @@
 Returns `True` if libarchive reports an error.
 
 ## See also
-* [CompressedStream.ReadError](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.ReadError)
+* [CompressedStream.ReadError](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.ReadError)

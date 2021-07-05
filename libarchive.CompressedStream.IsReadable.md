@@ -9,4 +9,4 @@
 Returns True if the stream is in decompression mode.
 
 ## See also
-* [CompressedStream.IsWriteable](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.IsWriteable)
+* [CompressedStream.IsWriteable](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.IsWriteable)

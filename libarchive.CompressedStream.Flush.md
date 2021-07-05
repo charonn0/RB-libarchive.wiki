@@ -9,4 +9,4 @@
 This feature is not currently implemented.
 
 ## See also
-* [CompressedStream.Write](https://github.com/charonn0/RB-libarchive/wiki/CompressedStream.Write)
+* [CompressedStream.Write](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Write)
