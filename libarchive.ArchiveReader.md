@@ -15,12 +15,12 @@ This class is the common ancestor for all archive readers. It provides a generic
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
-* [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Constructor)
 * [MoveNext](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.MoveNext)
+
+## Protected Methods
+These methods are available to subclasses.
+* [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Constructor)
 * [Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Constructor)
-* [OpenFile](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.OpenFile)
-* [OpenMemory](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.OpenMemory)
-* [OpenStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.OpenStream)
 * [ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryData)
 * [ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryDataBlock)
 * [SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFilter)
@@ -33,7 +33,6 @@ This class is the common ancestor for all archive readers. It provides a generic
 * [SetOptions](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetOptions)
 * [SkipEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SkipEntryData)
 
-
 ## Properties
 * [CanDecryptData As Boolean](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.CanDecryptData)
 * [CanDecryptMetaData As Boolean](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.CanDecryptMetaData)
@@ -42,3 +41,7 @@ This class is the common ancestor for all archive readers. It provides a generic
 * [FormatVariant As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.FormatVariant)
 * [HasEncryptedEntries As Boolean](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.HasEncryptedEntries)
 * [Password As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Password)
+
+## See also
+* [libarchive.CreateArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateArchive)
+* [libarchive.OpenArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenArchive)
