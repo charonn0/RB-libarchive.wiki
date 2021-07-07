@@ -1,14 +1,15 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).Create
 
-## Method Signature
+## Method Signatures
 ```xojo
  Shared Function Create(Output As FolderItem, Compressor As libarchive.CompressionType, CompressionLevel As UInt32 = 6) As libarchive.CompressedStream
+ Shared Function Create(Output As Writeable,  Compressor As libarchive.CompressionType, CompressionLevel As UInt32 = 6) As libarchive.CompressedStream
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Output|`FolderItem`|Compressed output will be written to this file.|
+|Output|`FolderItem` or `Writeable`|Compressed output will be written to this object.|
 |Compressor|`CompressionType`|The compression filter to use.|
 |CompressionLevel|UInt32|Optional. The compression level to apply.|
 
@@ -16,7 +17,7 @@
 A new instance of CompressedStream, or Nil on error
 
 ## Remarks
-Creates a new compressed stream for writing. Compressed data will be written to the `Output` file.
+Creates a new compressed stream for writing. Compressed data will be written to the `Output` file or stream.
 
 ## Example
 This example demonstrates how to use the `CompressedStream.Open` and `CompressedStream.Create` shared methods to read and write a gzip-compressed text file on the user's desktop.
