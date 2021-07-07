@@ -10,7 +10,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Output|`FolderItem` or `Writeable`|Compressed output will be written to this object.|
-|Compressor|`CompressionType`|The compression filter to use.|
+|Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|The compression filter to use.|
 |CompressionLevel|UInt32|Optional. The compression level to apply.|
 
 ## Return value
