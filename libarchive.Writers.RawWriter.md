@@ -33,3 +33,7 @@ This class is a specialized subclass of the [ArchiveWriter](https://github.com/c
 * [Encryption As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Encryption)
 * [Format As ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Format)
 * [Password As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Password)
+
+## See also
+* [RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader) class
+* [CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream) class
