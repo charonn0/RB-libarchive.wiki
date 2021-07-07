@@ -30,3 +30,7 @@ This class is a specialized subclass of the [ArchiveReader](https://github.com/c
 * [IsOpen As Boolean](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.IsOpen)
 * [LastError As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.LastError)
 * [Password As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Password)
+
+## See also
+* [RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter) class
+* [CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream) class
