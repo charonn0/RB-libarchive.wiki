@@ -1,8 +1,8 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers.RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter).WriteEntryDataBlock
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).[RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter).WriteEntryDataBlock
 
 ## Method Signature
 ```xojo
- Protected Sub WriteEntryDataBlock(Block As MemoryBlock)
+ Sub WriteEntryDataBlock(Block As MemoryBlock)
 ```
 
 ## Parameters
