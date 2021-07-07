@@ -34,3 +34,6 @@ Returns an array of zero or more [ArchiveEntry](https://github.com/charonn0/RB-l
 
 ## Remarks
 Reads an archive and extracts it into the ExtractTo directory. 
+
+## See also
+* [WriteArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.WriteArchive) method
