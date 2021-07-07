@@ -1,21 +1,22 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).Open
 
-## Method Signature
+## Method Signatures
 ```xojo 
  Shared Function Open(Input As FolderItem, Compressor As libarchive.CompressionType) As libarchive.CompressedStream
+ Shared Function Open(Input As Readable,   Compressor As libarchive.CompressionType) As libarchive.CompressedStream
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Input|FolderItem|The existing compressed stream to open|
+|Input|`FolderItem` or `Readable`|The existing compressed stream to open.|
 |Compressor|CompressionType|The compression filter to use.|
 
 ## Return value
 A new instance of CompressedStream, or Nil on error
 
 ## Remarks
-Opens an existing compressed file for decompression.
+Opens an existing compressed file or stream for decompression.
 
 ## Example
 This example demonstrates how to use the `CompressedStream.Open` and `CompressedStream.Create` shared methods to read and write a gzip-compressed text file on the user's desktop.
