@@ -7,7 +7,11 @@
 ```
 
 ## Remarks
-This class represents a compressed stream. It can be used to read or write any supported compression type.
+A `CompressedStream` is a compressed data stream. It can read or write streams using any compression filter supported by libarchive.
+
+Instances of `CompressedStream` can be created directly from a `BinaryStream` or `MemoryBlock` by passing it to the `Constructor()` method, or from other kinds of objects through the `Open()` and `Create()` shared methods.
+
+This class implements the [Readable](http://docs.xojo.com/index.php/Readable) and [Writeable](http://docs.xojo.com/index.php/Writeable) class interfaces.
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Close)
