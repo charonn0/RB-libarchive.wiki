@@ -10,7 +10,7 @@
 |Name|Type|Comment|
 |----|----|-------|
 |Input|`FolderItem` or `Readable`|The existing compressed stream to open.|
-|Compressor|CompressionType|The compression filter to use.|
+|Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|The compression filter to use.|
 
 ## Return value
 A new instance of CompressedStream, or Nil on error
