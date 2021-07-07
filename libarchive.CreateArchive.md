@@ -22,7 +22,7 @@
 |Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|The compression filter to use.|
 
 ## Return value
-Returns an instance of `ArchiveWriter` on success. On error an exception will be raised.
+Returns an instance of [ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter) on success. On error an exception will be raised.
 
 ## Remarks
 Constructs a generic `ArchiveWriter`.
