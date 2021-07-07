@@ -3,11 +3,11 @@
 ## Class Declaration
 ```xojo
  Protected Class RAR5Reader
- Inherits libarchive.ArchiveReader
+ Inherits libarchive.Readers.RARReader
 ```
 
 ## Remarks
-This class is a specialized subclass of the [ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader) class for reading `.rar` archives.
+This class is a specialized subclass of the [RARReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RARReader) class for reading only RAR version 5 archives.
 
 ## Events
 * [ExtractProgress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ExtractProgress)
