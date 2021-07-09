@@ -1,8 +1,8 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).ISOWriter
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).ISO9660Writer
 
 ## Class Declaration
 ```xojo
- Protected Class ISOWriter
+ Protected Class ISO9660Writer
  Inherits libarchive.ArchiveWriter
 ```
 
@@ -11,7 +11,7 @@ This class is a specialized subclass of the [ArchiveWriter](https://github.com/c
 
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
-* [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.ISOWriter.Constructor)
+* [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.ISO9660Writer.Constructor)
 * [CreateFile](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CreateFile)
 * [CreateMemory](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CreateMemory)
 * [SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFilter)
