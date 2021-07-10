@@ -6,6 +6,8 @@
     * [ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry)
   * [ArchiveException](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveException)
   * [CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream)
+  * [Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers)
+  * [Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers)
 
 ***
 
