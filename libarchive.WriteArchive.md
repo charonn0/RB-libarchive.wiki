@@ -3,7 +3,7 @@
 ## Method Signatures
 ```xojo
  Protected Sub WriteArchive(Archivist As libarchive.ArchiveType, Compressor As libarchive.CompressionType, ToArchive() As FolderItem, OutputFile As FolderItem, RelativeRoot As FolderItem, Password As String = "", Overwrite As Boolean = False)
- Protected Sub WriteArchive(Archivist As libarchive.ArchiveType, Compressor As libarchive.CompressionType, TargetDirectory As FolderItem, OutputFile As FolderItem, Password As String = "")
+ Protected Sub WriteArchive(Archivist As libarchive.ArchiveType, Compressor As libarchive.CompressionType, TargetDirectory As FolderItem, OutputFile As FolderItem, Password As String = "", Overwrite As Boolean = False)
  Protected Sub WriteArchive(Archive As libarchive.ArchiveWriter, ToArchive() As FolderItem, RelativeRoot As FolderItem, Password As String = "")
  Protected Sub WriteArchive(Archive As libarchive.ArchiveWriter, TargetDirectory As FolderItem, Password As String = "")
 ```
@@ -28,6 +28,7 @@
 |TargetDirectory|`FolderItem`|A directory to be recursively archived.|
 |OutputFile|`FolderItem`|The file to be created.|
 |Password|`String`|Optional. The encryption password to use.|
+|Overwrite|`Boolean`|Optional. The If `True`, then the `OutputFile` will be overwritten if it exists.|
 
 ### `WriteArchive(libarchive.ArchiveWriter, FolderItem(), FolderItem, String)`
 |Name|Type|Comment|
