@@ -3,7 +3,7 @@
 ## Method Signatures
 ```xojo
  // General purpose constructors
- Sub Constructor(Source As MemoryBlock, Compressor As libarchive.CompressionType, CompressionLevel As Integer = 6)
+ Sub Constructor(Source As MemoryBlock,  Compressor As libarchive.CompressionType, CompressionLevel As Integer = 6)
  Sub Constructor(Source As BinaryStream, Compressor As libarchive.CompressionType, CompressionLevel As Integer = 6)
 
  // Constructors available to subclasses
