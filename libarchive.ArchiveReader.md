@@ -48,3 +48,4 @@ These methods are available to subclasses.
 ## See also
 * [libarchive.CreateArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateArchive)
 * [libarchive.OpenArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenArchive)
+* [libarchive.OpenAsArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenAsArchive)
