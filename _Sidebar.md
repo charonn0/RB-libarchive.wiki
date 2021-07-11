@@ -14,3 +14,4 @@
 * [Examples](https://github.com/charonn0/RB-libarchive/wiki#examples)
   * [Creating archives](https://github.com/charonn0/RB-libarchive/wiki/Archiver-Example)
   * [Extracting archives](https://github.com/charonn0/RB-libarchive/wiki/Extractor-Example)
+  * [Compressed streams](https://github.com/charonn0/RB-libarchive/wiki/Compressed-Stream-Examples)
