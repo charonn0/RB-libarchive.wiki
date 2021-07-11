@@ -20,7 +20,7 @@
 |Password|`String`|Optional. The encryption password to use.|
 |Overwrite|`Boolean`|Optional. The If `True`, then the `OutputFile` will be overwritten if it exists.|
 
-### `WriteArchive(libarchive.ArchiveType, libarchive.CompressionType, FolderItem, FolderItem, String)`
+### `WriteArchive(libarchive.ArchiveType, libarchive.CompressionType, FolderItem, FolderItem, String, Boolean)`
 |Name|Type|Comment|
 |----|----|-------|
 |Archivist|`ArchiveType`|The archive format.|
