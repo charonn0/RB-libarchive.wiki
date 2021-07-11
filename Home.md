@@ -44,4 +44,4 @@ libarchive is not installed by default on most operating systems, you will need 
 ## Examples
 * [Generic extractor](https://github.com/charonn0/RB-libarchive/wiki/Extractor-Example)
 * [Generic archiver](https://github.com/charonn0/RB-libarchive/wiki/Archiver-Example)
-* [Compressed streams](https://github.com/charonn0/RB-libarchive/wiki/Compressed-Stream-Example)
+* [Compressed streams](https://github.com/charonn0/RB-libarchive/wiki/Compressed-Stream-Examples)
