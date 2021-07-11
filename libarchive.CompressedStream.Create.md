@@ -26,7 +26,7 @@ This example demonstrates how to use the `CompressedStream.Open` and `Compressed
   Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   Dim gzipstream As libarchive.CompressedStream
   
-  ' Create the file and then the compression stream
+  ' Create the file as a compression stream
   gzipstream = libarchive.CompressedStream.Create(outfile, libarchive.CompressionType.GZip)
   For i As Integer = 0 To 9
     gzipstream.Write("This text will be compressed using gzip!")
