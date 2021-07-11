@@ -34,3 +34,7 @@ These methods are available to subclasses.
 * [Encryption As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Encryption)
 * [Format As ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Format)
 * [Password As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Password)
+
+## See also
+* [libarchive.CreateArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateArchive)
+* [libarchive.CreateAsArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateAsArchive)
