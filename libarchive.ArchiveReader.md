@@ -46,6 +46,5 @@ These methods are available to subclasses.
 * [Password As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Password)
 
 ## See also
-* [libarchive.CreateArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateArchive)
 * [libarchive.OpenArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenArchive)
 * [libarchive.OpenAsArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenAsArchive)
