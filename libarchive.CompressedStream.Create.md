@@ -39,7 +39,7 @@ This example demonstrates how to use the `CompressedStream.Open` and `Compressed
   Do Until gzipstream.EOF
     s = gzipstream.Read(1024 * 64)
   Loop
-  gzipstream.Close
+  gzipstream.Close()
   
   MsgBox(s)
   ```
