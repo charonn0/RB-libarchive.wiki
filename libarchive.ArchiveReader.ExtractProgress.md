@@ -15,5 +15,5 @@
 Return `True` to abort the operation.
 
 ## Remarks
-This event is raised one or more times for each entry in the archive as it is being extracted..
+This event is raised one or more times for each entry in the archive as it is being extracted.
 
