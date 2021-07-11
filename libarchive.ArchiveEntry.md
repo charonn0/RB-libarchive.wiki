@@ -11,6 +11,12 @@ This class represents a single entry in an archive.
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.Constructor)
 * [Extract](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.Extract)
+* [ExtractPath](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.ExtractPath)
+
+## Protected Methods
+These methods are available to subclasses.
+* [GetMetaData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.GetMetaData)
+* [SetMetaData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.SetMetaData)
 
 ## Properties
 * [AccessTime As Date](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.AccessTime)
