@@ -18,7 +18,7 @@
 ### `CreateArchive(MemoryBlock, libarchive.ArchiveType, libarchive.CompressionType)`
 |Name|Type|Comment|
 |----|----|-------|
-|WriteTo|`MemoryBlock`|A file to create the archive in.|
+|WriteTo|`MemoryBlock`|A `MemoryBlock` to create the archive in.|
 |Archivist|[ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType)|The archive format to use.|
 |Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|Optional. The compression filter to use.|
 
