@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```xojo 
- Function Read(Count As Integer, encoding As TextEncoding = Nil) As String
+ Function Read(Count As Integer, encoding As TextEncoding = Nil) As String Implements Readable.Read
 ```
 
 ## Parameters
@@ -15,7 +15,7 @@
 The decompressed data. 
 
 ## Remarks
-This method reads from the compressed stream. 
+Reads compressed bytes from the stream and returns **at most** `Count` decompressed bytes.
 
 ## See also
 * [CompressedStream.EOF](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.EOF)
