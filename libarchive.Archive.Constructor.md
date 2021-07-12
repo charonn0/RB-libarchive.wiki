@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Raises an exception if libarchive is not available at runtime.
+Raises an exception if libarchive is not available at runtime. Subclasses should call this Constructor before doing anything else.
