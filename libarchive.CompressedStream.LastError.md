@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the most recent libarchive error code.
+Returns the most recent error code for this instance of CompressedStream.
