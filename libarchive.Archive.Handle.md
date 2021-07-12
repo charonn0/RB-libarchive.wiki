@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the opaque handle of the archive. 
+The opaque handle of the archive. 
