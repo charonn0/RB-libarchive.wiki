@@ -7,8 +7,8 @@
  Sub Constructor(Source As BinaryStream, Compressor As libarchive.CompressionType, CompressionLevel As Integer = 6)
 
  // Constructors available to subclasses
- Protected Sub Constructor(Engine As libarchive.Readers.RawReader, Destination As Writeable)
- Protected Sub Constructor(Engine As libarchive.Writers.RawWriter, Source As Readable)
+ Protected Sub Constructor(Engine As libarchive.Readers.RawReader)
+ Protected Sub Constructor(Engine As libarchive.Writers.RawWriter)
 ```
 
 ## Parameters
@@ -26,21 +26,18 @@
 |Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|The compression filter to use.|
 |CompressionLevel|`Integer`|Optional. The compression level to use (if applicable).|
 
-#### `Protected Constructor(libarchive.Readers.RawReader, Writeable)`
+#### `Protected Constructor(libarchive.Readers.RawReader)`
 |Name|Type|Comment|
 |----|----|-------|
 |Engine|[Readers.RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader)|An instance of `RawReader` that is ready to receive uncompressed input.|
-|Destination|Writeable|The stream to which compressed output will be written.|
 
-#### `Protected Constructor(libarchive.Writers.RawWriter, Readable)`
+#### `Protected Constructor(libarchive.Writers.RawWriter)`
 |Name|Type|Comment|
 |----|----|-------|
 |Engine|[Writers.RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter)|An instance of `RawWriter` that is ready to receive compressed input.|
-|Source|Readable|The stream from which compressed bytes are to be read.|
 
 ## Remarks
 Constructs a CompressedStream from the `Source` MemoryBlock or BinaryStream. If the `Source` as a MemoryBlock has a Size of zero, or as a BinaryStream its `Length` is equal to its `Position`, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
-
 
 Protected constructors are for advanced users with special cases. If that's not you then you probably want the [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Create) and [CompressedStream.Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Open) shared methods instead.
 
