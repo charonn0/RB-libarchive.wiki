@@ -12,6 +12,7 @@ This class represents a single entry in an archive.
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.Constructor)
 * [Extract](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.Extract)
 * [ExtractPath](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.ExtractPath)
+* [Reset](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry.Reset)
 
 ## Protected Methods
 These methods are available to subclasses.
