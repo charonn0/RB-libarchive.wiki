@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the `True` if libarchve can decrypt this archive.
+Returns the `True` if libarchive can decrypt this archive.
