@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns the currently selected entry in the archive.
+Returns the currently selected entry in the archive. If no entry has been selected yet then the first entry is selected automatically.
 
 ## See also
 * [ArchiveReader.MoveNext](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.MoveNext)
