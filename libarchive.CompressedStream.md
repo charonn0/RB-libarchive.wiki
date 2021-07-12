@@ -31,3 +31,6 @@ This class implements the [Readable](http://docs.xojo.com/index.php/Readable) an
 ## Shared Methods
 * [Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Create)
 * [Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Open)
+
+## See also
+* [Compressed stream examples](https://github.com/charonn0/RB-libarchive/wiki/Compressed-Stream-Examples)
