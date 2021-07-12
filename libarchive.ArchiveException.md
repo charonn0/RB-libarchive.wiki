@@ -23,7 +23,7 @@ This exception type will be raised if a required libarchive function call return
 |ERR_TOO_LATE|`-103`|An invalid sequence of operations was performed.|
 |ERR_TOO_EARLY|`-104`|An invalid sequence of operations was performed.|
 |ERR_SIZE_REQUIRED|`-105`|The operation cannot be performed on a memory block of unknown size.|
-|ERR_INVALID_OPERATION|`-106`|Invalid sequence of commands.|
+|ERR_INVALID_OPERATION|`-106`|A contradictory sequence of operations was performed.|
 |ERR_WRITE_ONLY_FORMAT|`-107`|libarchive cannot read this archive format.|
 
 
