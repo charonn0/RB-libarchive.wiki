@@ -6,4 +6,4 @@
 ```
 
 ## Remarks
-Returns the `True` if libarchve has detected at least one encrypted entry so far.
+Returns the `True` if libarchive has detected at least one encrypted entry so far.
