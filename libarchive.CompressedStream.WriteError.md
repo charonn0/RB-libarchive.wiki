@@ -2,11 +2,11 @@
 
 ## Method Signature
 ```xojo 
- Function WriteError() As Boolean
+ Function WriteError() As Boolean Implements Writeable.WriteError
 ```
 
 ## Return value
-Returns `True` if libarchive reports an error.
+Returns True if libarchive reports an error, whether recoverable or not.
 
 ## See also
 * [CompressedStream.ReadError](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.ReadError)
