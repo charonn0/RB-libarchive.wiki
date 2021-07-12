@@ -6,5 +6,5 @@
 ```
 
 ## Remarks
-Gets and sets the password to be used in encrypting encrypted entries. Must be set before the archive is created.
+Gets and sets the password to be used in encrypting encrypted entries. Must be set before the archive is created. A password may or may not be meaningful depending on the archive format.
 
