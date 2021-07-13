@@ -1,4 +1,4 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers.RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader).Constructor
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).[RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader).Constructor
 
 ## Method Signatures
 ```xojo
