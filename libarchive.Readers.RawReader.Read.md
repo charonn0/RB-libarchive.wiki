@@ -1,0 +1,17 @@
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers.RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader).Read
+
+## Method Signature
+```xojo
+ Function Read(Count As Integer) As String
+```
+
+## Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|Count|`Integer`|The number of decompressed bytes to read.|
+
+## Return value
+A `String` containing at most `Count` bytes.
+
+## Remarks
+Decompresses data from a compressed stream and returns it.
