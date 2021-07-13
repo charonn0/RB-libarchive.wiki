@@ -2,9 +2,9 @@
 
 ## Method Signatures
 ```xojo
- Protected Function CreateArchive(WriteTo As FolderItem, Archivist As libarchive.ArchiveType, Optional Compressor As libarchive.CompressionType) As libarchive.ArchiveWriter
+ Protected Function CreateArchive(WriteTo As FolderItem,  Archivist As libarchive.ArchiveType, Optional Compressor As libarchive.CompressionType) As libarchive.ArchiveWriter
  Protected Function CreateArchive(WriteTo As MemoryBlock, Archivist As libarchive.ArchiveType, Optional Compressor As libarchive.CompressionType) As libarchive.ArchiveWriter
- Protected Function CreateArchive(WriteTo As Writeable, Archivist As libarchive.ArchiveType, Optional Compressor As libarchive.CompressionType) As libarchive.ArchiveWriter
+ Protected Function CreateArchive(WriteTo As Writeable,   Archivist As libarchive.ArchiveType, Optional Compressor As libarchive.CompressionType) As libarchive.ArchiveWriter
 ```
 
 ## Parameters
