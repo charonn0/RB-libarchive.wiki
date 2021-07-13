@@ -1,4 +1,4 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers.RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader).Read
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).[RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader).Read
 
 ## Method Signature
 ```xojo
@@ -15,3 +15,7 @@ A `String` containing at most `Count` bytes.
 
 ## Remarks
 Decompresses data from a compressed stream and returns it.
+
+## See also
+* [ArchiveReader.ReadEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryData)
+* [ArchiveReader.ReadEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ReadEntryDataBlock)
