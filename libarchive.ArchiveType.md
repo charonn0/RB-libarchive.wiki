@@ -3,7 +3,6 @@
 ## Enumeration
 ```xojo
 Protected Enum ArchiveType
-  SevenZip
   All
   Ar
   Cabinet
@@ -16,6 +15,7 @@ Protected Enum ArchiveType
   RAR
   RAR5
   Raw
+  SevenZip
   Shar
   TAR
   WArc
