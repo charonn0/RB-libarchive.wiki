@@ -12,6 +12,7 @@ This class is a specialized subclass of the [ArchiveWriter](https://github.com/c
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.XarWriter.Constructor)
+* [WriteEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntry)
 
 ## Protected Methods
 These methods are available to subclasses.
@@ -24,7 +25,6 @@ These methods are available to subclasses.
 * [SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFormatOption)
 * [SetOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetOption)
 * [SetOptions](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetOptions)
-* [WriteEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntry)
 * [WriteEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryDataBlock)
 * [WriteEntryFinished](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryFinished)
 * [WriteEntryHeader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryHeader)
