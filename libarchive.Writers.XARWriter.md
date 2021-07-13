@@ -12,8 +12,10 @@ This class is a specialized subclass of the [ArchiveWriter](https://github.com/c
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.XarWriter.Constructor)
-* [CreateFile](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CreateFile)
-* [CreateMemory](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CreateMemory)
+
+## Protected Methods
+These methods are available to subclasses.
+* [Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Create)
 * [SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFilter)
 * [SetFilterName](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFilterName)
 * [SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFilterOption)
