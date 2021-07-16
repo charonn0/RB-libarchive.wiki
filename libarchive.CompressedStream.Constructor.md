@@ -29,12 +29,12 @@
 #### `Protected Constructor(libarchive.Readers.RawReader)`
 |Name|Type|Comment|
 |----|----|-------|
-|Engine|[Readers.RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader)|An instance of `RawReader` that is ready to receive uncompressed input.|
+|Engine|[Readers.RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader)|An instance of `RawReader` that is ready to produce uncompressed output.|
 
 #### `Protected Constructor(libarchive.Writers.RawWriter)`
 |Name|Type|Comment|
 |----|----|-------|
-|Engine|[Writers.RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter)|An instance of `RawWriter` that is ready to receive compressed input.|
+|Engine|[Writers.RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter)|An instance of `RawWriter` that is ready to receive uncompressed input.|
 
 ## Remarks
 Constructs a CompressedStream from the `Source` MemoryBlock or BinaryStream. If the `Source` as a MemoryBlock has a Size of zero, or as a BinaryStream its `Length` is equal to its `Position`, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
