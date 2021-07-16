@@ -37,7 +37,7 @@
 |Engine|[Writers.RawWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.RawWriter)|An instance of `RawWriter` that is ready to receive uncompressed input.|
 
 ## Remarks
-Constructs a CompressedStream from the `Source` MemoryBlock or BinaryStream. If the `Source` as a MemoryBlock has a Size of zero, or as a BinaryStream its `Length` is equal to its `Position`, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
+Constructs a CompressedStream from the `Source` MemoryBlock or BinaryStream. If the `Source` as a MemoryBlock has a `Size` of zero, or as a BinaryStream its `Length` is equal to its `Position`, then compressed data will be written to the `Source`; otherwise, the `Source` will be used as input to be decompressed.
 
 Protected constructors are for advanced users with special cases. If that's not you then you probably want the [CompressedStream.Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Create) and [CompressedStream.Open](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream.Open) shared methods instead.
 
