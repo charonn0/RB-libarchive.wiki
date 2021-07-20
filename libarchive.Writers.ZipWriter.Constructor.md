@@ -1,4 +1,4 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).[ZipWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ZipWriter).Constructor
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).[ZipWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.ZipWriter).Constructor
 
 ## Method Signatures
 ```xojo
