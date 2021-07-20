@@ -30,6 +30,7 @@ These methods are available to subclasses.
 * [WriteEntryHeader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryHeader)
 
 ## Properties
+* [Compressed As Boolean](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.ZipWriter.Compressed)
 * [CompressionLevel As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CompressionLevel)
 * [Encryption As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Encryption)
 * [Format As ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Format)
