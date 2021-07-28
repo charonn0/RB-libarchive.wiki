@@ -34,3 +34,6 @@ Returns an instance of [ArchiveReader](https://github.com/charonn0/RB-libarchive
 
 ## Remarks
 Constructs a generic `ArchiveReader`.
+
+## See also
+* [ReadArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ReadArchive) method
