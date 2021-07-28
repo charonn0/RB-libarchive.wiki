@@ -9,6 +9,9 @@
 ## Remarks
 This class is the common ancestor for all archive writers. It provides a generic interface for writing any supported archive format; format-specific subclasses provide format-specific features.
 
+## Events
+* [Progress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Progress)
+
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
 * [WriteEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntry)
