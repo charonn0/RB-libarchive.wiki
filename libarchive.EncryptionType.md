@@ -1,4 +1,4 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).ArchiveType
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).EncryptionType
 
 ## Enumeration
 ```xojo
