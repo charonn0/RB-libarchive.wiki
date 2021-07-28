@@ -10,7 +10,7 @@
 This class is a specialized subclass of the [ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader) class for reading raw compressed streams.
 
 ## Events
-* [ExtractProgress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ExtractProgress)
+* [Progress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Progress)
 * [GetPassword](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.GetPassword)
 
 ## Methods

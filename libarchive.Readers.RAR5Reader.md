@@ -10,7 +10,7 @@
 This class is a specialized subclass of the [RARReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RARReader) class for reading only RAR version 5 archives.
 
 ## Events
-* [ExtractProgress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.ExtractProgress)
+* [Progress](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Progress)
 * [GetPassword](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.GetPassword)
 
 ## Methods

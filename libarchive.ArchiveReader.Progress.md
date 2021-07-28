@@ -1,8 +1,8 @@
-# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).ExtractProgress
+# [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).Progress
 
 ## Event Signature
 ```xojo
- Event Function ExtractProgress(Item As libarchive.ArchiveEntry, Position As Int64) As Boolean
+ Event Function Progress(Item As libarchive.ArchiveEntry, Position As Int64) As Boolean
 ```
 
 ## Parameters
