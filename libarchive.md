@@ -36,4 +36,5 @@ Contains all methods, properties, classes, etc. relating to libarchive.
 ## Enumerations
 * [ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType)
 * [CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)
+* [EncryptionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.EncryptionType)
 * [EntryType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.EntryType)
