@@ -34,3 +34,6 @@ Returns an instance of [ArchiveWriter](https://github.com/charonn0/RB-libarchive
 
 ## Remarks
 Constructs a generic `ArchiveWriter`.
+
+## See also
+* [WriteArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.WriteArchive) method
