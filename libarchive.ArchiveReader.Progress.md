@@ -2,13 +2,13 @@
 
 ## Event Signature
 ```xojo
- Event Function Progress(Item As libarchive.ArchiveEntry, Position As Int64) As Boolean
+ Event Function Progress(Entry As libarchive.ArchiveEntry, Position As Int64) As Boolean
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Item|[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry)|The entry that is being extracted.|
+|Entry|[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry)|The entry that is being extracted.|
 |Position|`Int64`|The current position in the entry.|
 
 ## Return value
