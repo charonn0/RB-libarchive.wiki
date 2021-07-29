@@ -1,5 +1,5 @@
 # Compressed Stream Examples
-These examples demonstrate how to use the `CompressedStream` class to read and write compressed streams that aren't encapsulated within an archive format.
+These examples demonstrate how to use the [CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream) class to read and write compressed streams that aren't part of an archive.
 
 ## Compression
 
