@@ -55,3 +55,13 @@ This example extracts an archive using the `ArchiveReader` class directly. You c
   If extractto <> Nil Then extractto.Close()
   reader.Close()
 ```
+
+## Extract an encrypted zip archive
+This example sets the decryption password on an instance of `ArchiveReader` before extraction:
+```xojo
+  Dim src As FolderItem = GetOpenFolderItem(ArchiveFileTypes.Zip) ' the archive file to extract
+  Dim dst As FolderItem = SelectFolder() ' the folder to extract into
+  Dim zip As libarchive.ArchiveReader = libarchive.OpenArchive(src, libarchive.ArchiveType.Zip)
+  zip.Password = "seekrit"
+  Dim lst() As libarchive.ArchiveEntry = libarchive.ReadArchive(zip, dst)
+```
