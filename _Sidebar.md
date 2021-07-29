@@ -10,14 +10,10 @@
   * Methods
     * [CreateArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateArchive)
     * [CreateAsArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateAsArchive)
-    * [IsAvailable](https://github.com/charonn0/RB-libarchive/wiki/libarchive.IsAvailable)
     * [OpenArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenArchive)
     * [OpenAsArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.OpenAsArchive)
     * [ReadArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ReadArchive)
     * [WriteArchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.WriteArchive)
-  * Modules
-    * [Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers)
-    * [Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers)
 
 ***
 
