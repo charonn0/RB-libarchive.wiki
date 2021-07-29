@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-A `CompressedStream` is a compressed data stream. It can read or write streams using any compression filter supported by libarchive.
+A `CompressedStream` is a `BinaryStream` work-alike for reading or writing compressed data streams that are not part of an archive. It can use any compression filter supported by libarchive.
 
 Instances of `CompressedStream` can be created directly from a `BinaryStream` or `MemoryBlock` by passing it to the `Constructor()` method, or from other kinds of objects through the `Open()` and `Create()` shared methods.
 
