@@ -6,7 +6,8 @@ This example creates an archive file from a directory tree.
 ```xojo
   Dim src As FolderItem = SelectFolder()
   Dim dst As FolderItem = GetSaveFolderItem(ArchiveFileTypes.Zip, src.Name + ".zip")
-  libarchive.WriteArchive(libarchive.ArchiveType.Zip, libarchive.CompressionType.All, src, dst)
+  Dim writer As libarchive.ArchiveWriter = libarchive.CreateArchive(dst, libarchive.ArchiveType.Zip)
+  libarchive.WriteArchive(writer, dst)
 ```
 
 This example creates an archive from a directory tree and writes the output to a `Writeable` object.
