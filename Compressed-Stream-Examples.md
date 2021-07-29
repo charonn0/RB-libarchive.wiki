@@ -34,14 +34,14 @@ This example compresses data in memory using GZip (any supported compression typ
 This example compresses data from memory into a `Writeable` object using GZip (any supported compression type can be used here.)
 
 ```xojo
-  Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   ' outstream could be any kind of Writeable object
-  Dim outstream As BinaryStream = BinaryStream.Create(outfile)
+  Dim outstream As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("hello.txt.gz"))
   Dim gzipstream As New libarchive.CompressedStream(outstream, libarchive.CompressionType.GZip)
   For i As Integer = 0 To 9
     gzipstream.Write("This text will be compressed using gzip!")
   Next
   gzipstream.Close()
+  outstream.Close()
 ```
 
 ## Decompression
@@ -58,6 +58,7 @@ This example decompresses the file from the compression examples into another fi
   Do Until gzipstream.EOF
     outstream.Write(gzipstream.Read(1024 * 64))
   Loop
+
   gzipstream.Close()
   outstream.Close
 ```
@@ -69,9 +70,11 @@ This example decompresses the file from the compression examples into a `MemoryB
   Dim srcfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   Dim gzipstream As libarchive.CompressedStream = libarchive.CompressedStream.Open(srcfile, libarchive.CompressionType.GZip)
   Dim output As String
+
   Do Until gzipstream.EOF
     output = output + gzipstream.Read(1024 * 64)
   Loop
+
   gzipstream.Close()
 ```
 
@@ -79,14 +82,15 @@ This example decompresses the file from the compression examples into a `MemoryB
 This example decompresses the file from the compression examples using GZip (any supported compression type can be used here.)
 
 ```xojo
-  Dim srcfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   ' srcstream could be any kind of Readable object
-  Dim srcstream As BinaryStream = BinaryStream.Open(srcfile)
+  Dim srcstream As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("hello.txt.gz"))
   Dim gzipstream As libarchive.CompressedStream = libarchive.CompressedStream.Open(srcstream, libarchive.CompressionType.GZip)
   Dim output As String
+
   Do Until gzipstream.EOF
     output = output + gzipstream.Read(1024 * 64)
   Loop
+
   gzipstream.Close()
   srcstream.Close()
   
