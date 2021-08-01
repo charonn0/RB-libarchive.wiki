@@ -1,6 +1,6 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).SetOptions
 
-## Method Signature
+## Method Signatures
 ```xojo
  Function SetOptions(Options() As String) As Boolean
 ```
