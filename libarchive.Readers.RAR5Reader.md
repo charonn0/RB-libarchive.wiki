@@ -17,6 +17,10 @@ This class is a specialized subclass of the [RARReader](https://github.com/charo
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RAR5Reader.Constructor)
 * [MoveNext](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.MoveNext)
+* [SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFilterOption)
+* [SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFormatOption)
+* [SetOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetOption)
+* [SetOptions](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetOptions)
 
 ## Protected Methods
 These methods are available to subclasses.
@@ -31,7 +35,6 @@ These methods are available to subclasses.
 * [SetFormatName](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFormatName)
 * [SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFormatOption)
 * [SetOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetOption)
-* [SetOptions](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetOptions)
 * [SkipEntryData](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SkipEntryData)
 
 ## Properties
