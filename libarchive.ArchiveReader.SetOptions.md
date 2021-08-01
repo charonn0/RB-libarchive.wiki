@@ -2,7 +2,7 @@
 
 ## Method Signature
 ```xojo
- Protected Function SetOptions(Options() As String) As Boolean
+ Function SetOptions(Options() As String) As Boolean
 ```
 
 ## Parameters
@@ -15,6 +15,16 @@ Returns `True` on success. Check [ArchiveReader.LastError](https://github.com/ch
 
 ## Remarks
 Sets several compression and/or archive options at once. Must be called before the archive is opened. 
+
+Individual options have one of the following forms:
+* `"option=value"`<br />
+The option/value pair will be provided to every module. Modules that do not accept an option with this name will ignore it.
+* `"option"`<br />
+The option will be provided to every module with a value of “1”.
+* `"!option"`<br />
+The option will be provided to every module with a NULL value. 
+* `"module:option=value"`, `"module:option"`, `"module:!option"`<br />
+As above, but the corresponding option and value will be provided only to modules whose name matches module.
 
 ## See also
 * [ArchiveReader.SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.SetFilterOption)
