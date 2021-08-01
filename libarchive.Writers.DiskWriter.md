@@ -12,12 +12,22 @@ This class is a specialized subclass of the [ArchiveWriter](https://github.com/c
 ## Methods
 * [Close](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Close)
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.DiskWriter.Constructor)
-* [SetOptions](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.DiskWriter.SetOptions)
+* [SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFilterOption)
+* [SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFormatOption)
+* [SetOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetOption)
+* [SetOptions](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetOptions)
 * [WriteEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.DiskWriter.WriteEntry)
 
 ## Protected methods
 These methods are available to subclasses.
 * [Create](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Create)
+* [SetFilter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFilter)
+* [SetFilterName](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFilterName)
+* [SetFilterOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFilterOption)
+* [SetFormat](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFormat)
+* [SetFormatName](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.SetFormatName)
+* [SetFormatOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetFormatOption)
+* [SetOption](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.SetOption)
 * [WriteEntryDataBlock](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryDataBlock)
 * [WriteEntryFinished](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryFinished)
 * [WriteEntryHeader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryHeader)
