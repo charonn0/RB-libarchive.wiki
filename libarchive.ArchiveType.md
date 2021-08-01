@@ -26,3 +26,7 @@ Protected Enum ArchiveType
 
 ## Remarks
 Used in to indicate an archive's format.
+
+## See also
+* [ArchiveReader.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Format)
+* [ArchiveWriter.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Format)
