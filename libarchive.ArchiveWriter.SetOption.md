@@ -1,14 +1,15 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).SetOption
 
-## Method Signature
+## Method Signatures
 ```xojo
+ Function SetOption(OptionName As String, OptionValue As String) As Boolean
  Protected Function SetOption(FilterOrFormatModule As String, OptionName As String, OptionValue As String) As Boolean
 ```
 
 ## Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|FilterOrFormatModule|`String`|The filter or format module to set an option for. For example `"bzip2"`.|
+|FilterOrFormatModule|`String`|The filter or format module to set an option for. For example `"bzip2"`. When called on the public API, all format modules will be offered the option.|
 |OptionName|`String`|The option to set. For example `"compression-level"`.|
 |OptionValue|`String`|The option value to set. For example `"9"`.|
 
