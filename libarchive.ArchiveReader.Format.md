@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns the format of the archive.
+Returns a member of the [ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType) enumeration, indicating the format of the archive.
 
 ## See also
-* [ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType) enum
+* [FormatVariant](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.FormatVariant) property
