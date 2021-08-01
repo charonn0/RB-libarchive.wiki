@@ -14,7 +14,7 @@
 |ToArchive|`FolderItem` array|A list of files to be archived.|
 |RelativeRoot|`FolderItem`|The root of the directory tree; used to generate a relative path.|
 
-### `WriteArchive(libarchive.ArchiveWriter, FolderItem, String)`
+### `WriteArchive(libarchive.ArchiveWriter, FolderItem)`
 |Name|Type|Comment|
 |----|----|-------|
 |Archive|`ArchiveWriter`|An [already opened](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CreateArchive) `ArchiveWriter` to write to.|
