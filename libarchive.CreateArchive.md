@@ -8,24 +8,9 @@
 ```
 
 ## Parameters
-### `CreateArchive(FolderItem, libarchive.ArchiveType, libarchive.CompressionType)`
 |Name|Type|Comment|
 |----|----|-------|
-|WriteTo|`FolderItem`|A file to create the archive in.|
-|Archivist|[ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType)|The archive format to use.|
-|Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|Optional. The compression filter to use.|
-
-### `CreateArchive(MemoryBlock, libarchive.ArchiveType, libarchive.CompressionType)`
-|Name|Type|Comment|
-|----|----|-------|
-|WriteTo|`MemoryBlock`|A `MemoryBlock` to create the archive in.|
-|Archivist|[ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType)|The archive format to use.|
-|Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|Optional. The compression filter to use.|
-
-### `CreateArchive(Writeable, libarchive.ArchiveType, libarchive.CompressionType)`
-|Name|Type|Comment|
-|----|----|-------|
-|WriteTo|`Writeable`|A stream to create the archive in.|
+|WriteTo|`FolderItem`, `MemoryBlock`, or `Writeable`|A file, memoryblock, or stream to create the archive in.|
 |Archivist|[ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType)|The archive format to use.|
 |Compressor|[CompressionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressionType)|Optional. The compression filter to use.|
 
