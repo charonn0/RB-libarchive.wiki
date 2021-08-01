@@ -6,7 +6,7 @@
 ```
 
 ## Remarks
-Returns the format subtype or variant of the archive.
+Returns an Int32 corresponding to one of the `libarchive.ARCHIVE_FORMAT_*` constants to indicate the format variant of the archive. For example, `ARCHIVE_FORMAT_TAR_USTAR` is the USTAR variant of the TAR format while `ARCHIVE_FORMAT_TAR_GNUTAR` is the GNU variant. 
 
 ## See also
-* [ArchiveReader.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Format)
+* [ArchiveReader.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.Format) property
