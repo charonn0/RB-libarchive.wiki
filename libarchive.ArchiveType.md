@@ -8,7 +8,6 @@ Protected Enum ArchiveType
   Cabinet
   CPIO
   Empty
-  GnuTar
   ISO9660
   LHA
   MTree
