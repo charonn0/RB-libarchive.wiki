@@ -9,4 +9,4 @@
 Returns a member of the [ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveType) enumeration, indicating the format of the archive.
 
 ## See also
-* [FormatVariant](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.FormatVariant) property
+* [ArchiveReader.FormatVariant](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.FormatVariant) property
