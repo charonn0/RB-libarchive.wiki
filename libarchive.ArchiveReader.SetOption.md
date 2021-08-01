@@ -1,6 +1,6 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).SetOption
 
-## Method Signature
+## Method Signatures
 ```xojo
  Function SetOption(OptionName As String, OptionValue As String) As Boolean
  Protected Function SetOption(FilterOrFormatModule As String, OptionName As String, OptionValue As String) As Boolean
