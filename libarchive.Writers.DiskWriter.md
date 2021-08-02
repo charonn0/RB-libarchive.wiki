@@ -32,3 +32,6 @@ These methods are available to subclasses.
 * [WriteEntryFinished](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryFinished)
 * [WriteEntryHeader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.WriteEntryHeader)
 
+## Properties
+* [Format As libarchive.ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Format)
+* [FormatVariant As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.FormatVariant)
