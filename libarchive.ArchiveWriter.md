@@ -40,7 +40,8 @@ These methods are available to subclasses.
 * [CompressionLevel As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CompressionLevel)
 * [Encryption As EncryptionType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Encryption)
 * [FilenameEncoding As TextEncoding](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.FilenameEncoding)
-* [Format As ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Format)
+* [Format As libarchive.ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Format)
+* [FormatVariant As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.FormatVariant)
 * [Password As String](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Password)
 
 ## See also
