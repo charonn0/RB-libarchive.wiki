@@ -25,7 +25,7 @@ This exception type will be raised if a required libarchive function call return
 |ERR_SIZE_REQUIRED|`-105`|The operation cannot be performed on a memory block of unknown size.|
 |ERR_INVALID_OPERATION|`-106`|A contradictory sequence of operations was performed.|
 |ERR_WRITE_ONLY_FORMAT|`-107`|libarchive cannot read this archive format.|
-
+|ERR_INCONCEIVABLE|`-108`|A pure virtual function was called.|
 
 ## Methods
 * [Constructor](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveException.Constructor)
