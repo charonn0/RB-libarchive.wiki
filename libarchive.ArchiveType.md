@@ -4,24 +4,22 @@
 ```xojo
 Protected Enum ArchiveType
   All
-  Ar
-  Cabinet
-  CPIO
-  Empty
-  ISO9660
-  LHA
-  MTree
-  RAR
-  RAR5
-  Raw
-  SevenZip
-  Shar
-  TAR
-  WArc
-  XAR
-  Zip
-  ZipStreamable
-  ZipSeekable
+  Ar       ' Read/Write
+  Cabinet  ' Read only
+  CPIO     ' Read/Write
+  Empty    ' Read/Write
+  ISO9660  ' Read/Write
+  LHA      ' Read only
+  MTree    ' Read/Write
+  RAR      ' Read only
+  RAR5     ' Read only
+  Raw      ' Read/Write
+  SevenZip ' Read/Write
+  Shar     ' Write only
+  TAR      ' Read/Write
+  WArc     ' Read only
+  XAR      ' Read/Write
+  Zip      ' Read/Write
 ```
 
 ## Remarks
