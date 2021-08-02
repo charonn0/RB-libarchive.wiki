@@ -34,6 +34,8 @@ These methods are available to subclasses.
 
 ## Properties
 * [CompressionLevel As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.CompressionLevel)
+* [Format As libarchive.ArchiveType](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Format)
+* [FormatVariant As Int32](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.FormatVariant)
 
 ## See also
 * [RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader) class
