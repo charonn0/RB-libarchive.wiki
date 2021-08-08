@@ -46,5 +46,4 @@ Used in to indicate an archive's format.
 |Zip|Read/Write|Zip, Zip64, and encrypted Zip archives.|
 
 ## See also
-* [ArchiveReader.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Format)
-* [ArchiveWriter.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter.Format)
+* [Archive.Format](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive.Format)
