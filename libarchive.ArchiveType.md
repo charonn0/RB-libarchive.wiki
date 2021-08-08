@@ -3,27 +3,27 @@
 ## Enumeration
 ```xojo
 Protected Enum ArchiveType
-  All
-  Ar
-  Cabinet
-  CPIO
-  Empty
-  ISO9660
-  LHA
-  MTree
-  RAR
-  RAR5
-  Raw
-  SevenZip
-  Shar
-  TAR
-  WArc
-  XAR
-  Zip
+  All=0
+  Ar=&h00070000
+  Cabinet=&h000C0000
+  CPIO=&h0010000
+  Empty=&h0060000
+  ISO9660=&h0040000
+  LHA=&h00B0000
+  MTree=&h0080000
+  RAR=&h00D0000
+  RAR5=&h00100000
+  Raw=&h0090000
+  SevenZip=&h000E0000
+  Shar=&h0020000
+  TAR=&h0030000
+  WArc=&h00F0000
+  XAR=&h00A0000
+  Zip=&h0050000
 ```
 
 ## Remarks
-Used in to indicate an archive's format.
+Used in to indicate an archive's format. 
 
 |Name|Mode(s)|Comment|
 |----|----|-------|
