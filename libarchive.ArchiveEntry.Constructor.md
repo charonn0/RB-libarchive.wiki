@@ -18,7 +18,7 @@
 #### `Constructor(libarchive.Archive)`
 |Name|Type|Comment|
 |----|----|-------|
-|Owner|`Archive`|Optional. The archive that owns the entry.|
+|Owner|`Archive`|Optional. Character-set conversion information will be pulled from this archive. If not specified then an internal default character-set conversion will be used.|
 
 #### `Constructor(libarchive.ArchiveEntry)`
 |Name|Type|Comment|
