@@ -13,9 +13,9 @@ This version reads bytes from the archive and updates the Block parameter to poi
 |----|----|-------|
 |Block|`MemoryBlock`|A MemoryBlock reference that will be updated to point to the data block.|
 |Offset|`UInt64`|A `UInt64` reference that will be updated to reflect the file offset of the block.|
-
+----
 ### `ReadEntryDataBlock(UInt32)`
-This version has a more conventional syntax but requires copying the buffer at least once.
+This version reads the requested number of bytes from the archive and copies them into a new MemoryBlock, which is then returned. This method will not raise the Progress() event. 
 |Name|Type|Comment|
 |----|----|-------|
 |Count|`UInt32`|The number of bytes to read from the entry.|
