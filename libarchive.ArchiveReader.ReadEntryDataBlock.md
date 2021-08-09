@@ -8,12 +8,14 @@
 
 ## Parameters
 ### `ReadEntryDataBlock(ByRef MemoryBlock, ByRef UInt64)`
+This version reads bytes from the archive and updates the Block parameter to point to the buffer containing the resulting data. The size of the buffer is returned. This awkward arrangement minimizes the need to copy the potentially large buffer. This method will not raise the Progress() event. The Offset parameter will be updated to reflect the offset within the output file at which the data should be written. Usually this will be equal to the number of bytes read so far, but in certain cases (e.g. sparse files) it won't.
 |Name|Type|Comment|
 |----|----|-------|
 |Block|`MemoryBlock`|A MemoryBlock reference that will be updated to point to the data block.|
 |Offset|`UInt64`|A `UInt64` reference that will be updated to reflect the file offset of the block.|
 
 ### `ReadEntryDataBlock(UInt32)`
+This version has a more conventional syntax but requires copying the buffer at least once.
 |Name|Type|Comment|
 |----|----|-------|
 |Count|`UInt32`|The number of bytes to read from the entry.|
