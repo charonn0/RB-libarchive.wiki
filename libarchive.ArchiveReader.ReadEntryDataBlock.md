@@ -13,7 +13,7 @@
 |Block|`MemoryBlock`|A MemoryBlock reference that will be updated to point to the data block.|
 |Offset|`UInt64`|A `UInt64` reference that will be updated to reflect the file offset of the block.|
 
-### `ReadEntryData(UInt32)`
+### `ReadEntryDataBlock(UInt32)`
 |Name|Type|Comment|
 |----|----|-------|
 |Count|`UInt32`|The number of bytes to read from the entry.|
