@@ -7,7 +7,7 @@
 ```
 
 ## Remarks
-This class is the common ancestor for all archive readers. It provides a generic interface for reading any supported archive format; format-specific subclasses provide format-specific features.
+This class is the common ancestor for all [archive readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers). It provides a generic interface for reading any supported archive format; format-specific subclasses provide format-specific features.
 
 ## Events
 * [GetPassword](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader.GetPassword)
