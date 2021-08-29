@@ -37,7 +37,7 @@ This example demonstrates how to use the `CompressedStream.Open` and `Compressed
   gzipstream = libarchive.CompressedStream.Open(outfile, libarchive.CompressionType.GZip)
   Dim s As String
   Do Until gzipstream.EOF
-    s = gzipstream.Read(1024 * 64)
+    s = s + gzipstream.Read(1024 * 64)
   Loop
   gzipstream.Close()
   
