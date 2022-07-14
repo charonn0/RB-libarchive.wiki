@@ -17,12 +17,12 @@ Returns an instance of [ArchiveWriter](https://github.com/charonn0/RB-libarchive
 ## Remarks
 Constructs a generic `ArchiveWriter`. If the `ArchiveType` is not specified then it will be inferred from the file name if possible.
 
-### Syntax
-This is an [extension method](https://docs.xojo.com/Extends) of the `FolderItem` class. Call it on the `FolderItem` you want to create the archive in:
+### Calling syntax
+This is a [class extension method](https://documentation.xojo.com/api/language/extends.html#extends). It gets called on an instance of `FolderItem`, for example:
 
 ```xojo
-  Dim output As FolderItem = SpecialFolder.Desktop.Child("output.zip")
-  Dim writer As libarchive.ArchiveWriter = output.CreateAsArchive()
+  Dim f As FolderItem = SpecialFolder.Desktop.Child("archive.zip")
+  Dim writer As libarchive.ArchiveWriter = f.CreateAsArchive()
 ```
 
 ## See also
