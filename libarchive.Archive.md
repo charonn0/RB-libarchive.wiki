@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).Archive
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class Archive
 ```
 

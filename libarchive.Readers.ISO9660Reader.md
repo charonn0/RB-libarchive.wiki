@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).ISO9660Reader
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ISO9660Reader
  Inherits libarchive.ArchiveReader
 ```

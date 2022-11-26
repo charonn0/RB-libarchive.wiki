@@ -4,7 +4,7 @@ These examples demonstrate how to extract an archive without needing to know exa
 ## Basic extraction
 This example extracts an archive file to a directory.
 
-```xojo
+```realbasic
   Dim src As FolderItem = GetOpenFolderItem(ArchiveFileTypes.All) ' the archive file to extract
   Dim dst As FolderItem = SelectFolder() ' the folder to extract into
   Dim lst() As libarchive.ArchiveEntry = libarchive.ReadArchive(src, dst)
@@ -12,7 +12,7 @@ This example extracts an archive file to a directory.
 
 This example extracts an archive from memory to a directory.
 
-```xojo
+```realbasic
   Dim archivedata As MemoryBlock ' assumed to already contain the archive data
   Dim dst As FolderItem = SelectFolder() ' the folder to extract into
   Dim reader As libarchive.ArchiveReader = libarchive.OpenArchive(archivedata, libarchive.ArchiveType.All)
@@ -21,7 +21,7 @@ This example extracts an archive from memory to a directory.
 
 This example extracts an archive from a `Readable` object to a directory.
 
-```xojo
+```realbasic
   Dim src As FolderItem = GetOpenFolderItem(ArchiveFileTypes.All) ' the archive file to extract
   Dim dst As FolderItem = SelectFolder() ' the folder to extract into
   ' srcstream could be any kind of Readable object
@@ -34,7 +34,7 @@ This example extracts an archive from a `Readable` object to a directory.
 ## Extract using an `ArchiveReader` object
 This example extracts an archive using the `ArchiveReader` class directly. You can create an `ArchiveReader` from any file, `Readable` object, or `MemoryBlock` that contains archive data.
 
-```xojo
+```realbasic
   Dim src As FolderItem = GetOpenFolderItem(ArchiveFileTypes.All) ' the archive to extract
   ' src could be a MemoryBlock or a Readable object instead of a FolderItem
   Dim reader As libarchive.ArchiveReader = libarchive.OpenArchive(src, libarchive.ArchiveType.All)
@@ -58,7 +58,7 @@ This example extracts an archive using the `ArchiveReader` class directly. You c
 
 ## Extract an encrypted zip archive
 This example sets the decryption password on an instance of `ArchiveReader` before extraction:
-```xojo
+```realbasic
   Dim src As FolderItem = GetOpenFolderItem(ArchiveFileTypes.Zip) ' the archive file to extract
   Dim dst As FolderItem = SelectFolder() ' the folder to extract into
   Dim zip As libarchive.ArchiveReader = libarchive.OpenArchive(src, libarchive.ArchiveType.Zip)

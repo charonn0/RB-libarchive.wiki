@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).[DiskWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.DiskWriter).Constructor
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Constructor(Output As FolderItem, Flags As Int32 = 0)
 ```
 

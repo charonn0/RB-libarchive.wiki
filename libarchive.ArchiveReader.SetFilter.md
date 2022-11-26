@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).SetFilter
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub SetFilter(Compressor As libarchive.CompressionType)
 ```
 

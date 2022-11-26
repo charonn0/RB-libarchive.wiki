@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Constructor(FromFile As FolderItem, Optional RelativeRoot As FolderItem)
  Sub Constructor(Optional Owner As libarchive.Archive)
  Sub Constructor(CloneFrom As libarchive.ArchiveEntry)

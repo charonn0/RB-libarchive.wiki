@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).XARReader
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class XARReader
  Inherits libarchive.ArchiveReader
 ```

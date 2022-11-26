@@ -6,7 +6,7 @@ These examples demonstrate how to use the [CompressedStream](https://github.com/
 ### Compress into a file
 This example compresses data from memory into a file using GZip (any supported compression type can be used here.)
 
-```xojo
+```realbasic
   Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   Dim gzipstream As libarchive.CompressedStream
   
@@ -21,7 +21,7 @@ This example compresses data from memory into a file using GZip (any supported c
 ### Compress into a `MemoryBlock`
 This example compresses data in memory using GZip (any supported compression type can be used here.)
 
-```xojo
+```realbasic
   Dim output As New MemoryBlock(0)
   Dim gzipstream As New libarchive.CompressedStream(output, libarchive.CompressionType.GZip)
   For i As Integer = 0 To 9
@@ -33,7 +33,7 @@ This example compresses data in memory using GZip (any supported compression typ
 ### Compress into a `Writeable` object
 This example compresses data from memory into a `Writeable` object using GZip (any supported compression type can be used here.)
 
-```xojo
+```realbasic
   ' outstream could be any kind of Writeable object
   Dim outstream As BinaryStream = BinaryStream.Create(SpecialFolder.Desktop.Child("hello.txt.gz"))
   Dim gzipstream As New libarchive.CompressedStream(outstream, libarchive.CompressionType.GZip)
@@ -49,7 +49,7 @@ This example compresses data from memory into a `Writeable` object using GZip (a
 ### Decompress into a file
 This example decompresses the file from the compression examples into another file using GZip (any supported compression type can be used here.)
 
-```xojo
+```realbasic
   Dim srcfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   Dim gzipstream As libarchive.CompressedStream = libarchive.CompressedStream.Open(srcfile, libarchive.CompressionType.GZip)
   Dim dstfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt")
@@ -66,7 +66,7 @@ This example decompresses the file from the compression examples into another fi
 ### Decompress into memory
 This example decompresses the file from the compression examples into a `MemoryBlock` using GZip (any supported compression type can be used here.)
 
-```xojo
+```realbasic
   Dim srcfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   Dim gzipstream As libarchive.CompressedStream = libarchive.CompressedStream.Open(srcfile, libarchive.CompressionType.GZip)
   Dim output As String
@@ -81,7 +81,7 @@ This example decompresses the file from the compression examples into a `MemoryB
 ### Decompress from a `Readable` object
 This example decompresses the file from the compression examples using GZip (any supported compression type can be used here.)
 
-```xojo
+```realbasic
   ' srcstream could be any kind of Readable object
   Dim srcstream As BinaryStream = BinaryStream.Open(SpecialFolder.Desktop.Child("hello.txt.gz"))
   Dim gzipstream As libarchive.CompressedStream = libarchive.CompressedStream.Open(srcstream, libarchive.CompressionType.GZip)

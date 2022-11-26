@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).OpenAsArchive
 
 ## Method Signatures
-```xojo
+```realbasic
  Function OpenAsArchive(Extends Archive As FolderItem) As libarchive.ArchiveReader
 ```
 
@@ -20,7 +20,7 @@ Constructs a generic `ArchiveReader`.
 ### Calling syntax
 This is a [class extension method](https://documentation.xojo.com/api/language/extends.html#extends). It gets called on an instance of `FolderItem`, for example:
 
-```xojo
+```realbasic
  Dim f As FolderItem = SpecialFolder.Desktop.Child("archive.zip")
  Dim reader As libarchive.ArchiveReader = f.OpenAsArchive()
 ```

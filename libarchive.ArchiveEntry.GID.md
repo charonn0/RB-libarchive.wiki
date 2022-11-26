@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).GID
 
 ## Property declaration
-```xojo
+```realbasic
  Dim GID As Int64
 ```
 

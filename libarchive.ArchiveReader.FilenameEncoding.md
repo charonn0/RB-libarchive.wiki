@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).FilenameEncoding
 
 ## Property declaration
-```xojo
+```realbasic
  Dim FilenameEncoding As TextEncoding
 ```
 

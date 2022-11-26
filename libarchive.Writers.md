@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).Writers
 
 ## Module declaration
-```xojo
+```realbasic
  Protected Module libarchive.Writers
 ```
 

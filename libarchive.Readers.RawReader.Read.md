@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).[RawReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers.RawReader).Read
 
 ## Method Signature
-```xojo
+```realbasic
  Function Read(Count As Integer) As String
 ```
 

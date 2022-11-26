@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).Progress
 
 ## Event Signature
-```xojo
+```realbasic
  Event Function Progress(Entry As libarchive.ArchiveEntry, Position As Int64) As Boolean
 ```
 

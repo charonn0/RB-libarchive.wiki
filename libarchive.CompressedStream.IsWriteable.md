@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).IsWriteable
 
 ## Property declaration
-```xojo 
+```realbasic 
  Dim IsWriteable As Boolean
 ```
 

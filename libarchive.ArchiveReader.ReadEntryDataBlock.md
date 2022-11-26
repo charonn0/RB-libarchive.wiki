@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).ReadEntryDataBlock
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function ReadEntryDataBlock(ByRef Block As MemoryBlock, ByRef Offset As UInt64) As UInt32
  Protected Function ReadEntryDataBlock(Count As UInt32) As MemoryBlock
 ```

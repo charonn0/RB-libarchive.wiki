@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).MTreeWriter
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class MTreeWriter
  Inherits libarchive.ArchiveWriter
 ```

@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).ArchiveType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum ArchiveType
   All=0
   Ar=&h00070000

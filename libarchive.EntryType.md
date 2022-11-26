@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).CompressionType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum EntryType
   File
   Directory

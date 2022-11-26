@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).WriteArchive
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Sub WriteArchive(Archive As libarchive.ArchiveWriter, ToArchive() As FolderItem, RelativeRoot As FolderItem)
  Protected Sub WriteArchive(Archive As libarchive.ArchiveWriter, TargetDirectory As FolderItem)
 ```

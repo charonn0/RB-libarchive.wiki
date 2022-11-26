@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Archive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive).IsOpen
 
 ## Property declaration
-```xojo
+```realbasic
  Dim IsOpen As Boolean
 ```
 

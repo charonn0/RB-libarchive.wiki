@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).AccessTime
 
 ## Property declaration
-```xojo
+```realbasic
  Dim AccessTime As Date
 ```
 

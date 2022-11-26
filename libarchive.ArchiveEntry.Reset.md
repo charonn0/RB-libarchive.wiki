@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).Reset
 
 ## Method Signature
-```xojo
+```realbasic
  Sub Reset(Optional FromFile As FolderItem, Optional RelativeRoot As FolderItem)
 ```
 

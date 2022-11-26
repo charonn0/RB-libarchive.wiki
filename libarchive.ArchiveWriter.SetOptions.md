@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).SetOptions
 
 ## Method Signature
-```xojo
+```realbasic
  Function SetOptions(Options() As String) As Boolean
 ```
 

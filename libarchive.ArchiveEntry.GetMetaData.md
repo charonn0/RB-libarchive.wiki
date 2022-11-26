@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).GetMetaData
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub GetMetadata()
 ```
 

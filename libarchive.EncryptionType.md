@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).EncryptionType
 
 ## Enumeration
-```xojo
+```realbasic
 Protected Enum EncryptionType
   None
   ZipCrypt

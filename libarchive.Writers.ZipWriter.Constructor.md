@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).[ZipWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.ZipWriter).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Constructor(File As FolderItem,    Compressor As libarchive.CompressionType)
  Sub Constructor(Buffer As MemoryBlock, Compressor As libarchive.CompressionType)
  Sub Constructor(WriteTo As Writeable,  Compressor As libarchive.CompressionType)

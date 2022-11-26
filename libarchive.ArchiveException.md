@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).ArchiveException
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class libarchive.ArchiveException
  Inherits RuntimeException
 ```

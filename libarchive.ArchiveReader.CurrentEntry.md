@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).CurrentEntry
 
 ## Property declaration
-```xojo
+```realbasic
  Dim CurrentEntry As libarchive.ArchiveEntry
 ```
 

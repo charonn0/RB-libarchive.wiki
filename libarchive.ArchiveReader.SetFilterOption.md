@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).SetFilterOption
 
 ## Method Signatures
-```xojo
+```realbasic
  Function SetFilterOption(OptionName As String, OptionValue As String) As Boolean
  Protected Function SetFilterOption(FilterModule As String, OptionName As String, OptionValue As String) As Boolean
 ```

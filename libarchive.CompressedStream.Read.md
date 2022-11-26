@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).Read
 
 ## Method Signature
-```xojo 
+```realbasic 
  Function Read(Count As Integer, encoding As TextEncoding = Nil) As String Implements Readable.Read
 ```
 

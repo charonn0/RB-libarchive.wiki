@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).ExtractPath
 
 ## Method Signature
-```xojo
+```realbasic
  Function ExtractPath(RelativeRoot As FolderItem, CreateMissingDirectories As Boolean) As FolderItem
 ```
 

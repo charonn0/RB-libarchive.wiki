@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).SetOption
 
 ## Method Signatures
-```xojo
+```realbasic
  Function SetOption(OptionName As String, OptionValue As String) As Boolean
  Protected Function SetOption(FilterOrFormatModule As String, OptionName As String, OptionValue As String) As Boolean
 ```

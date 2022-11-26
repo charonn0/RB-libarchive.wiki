@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).SetMetaData
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub SetMetadata(FromFile As FolderItem, RelativeRoot As FolderItem)
 ```
 

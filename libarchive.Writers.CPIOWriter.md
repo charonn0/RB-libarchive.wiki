@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).CPIOWriter
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class CPIOWriter
  Inherits libarchive.ArchiveWriter
 ```

@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).WriteEntry
 
 ## Method Signature
-```xojo
+```realbasic
  Sub WriteEntry(Entry As libarchive.ArchiveEntry, Source As Readable)
 ```
 

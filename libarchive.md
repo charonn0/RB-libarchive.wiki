@@ -1,7 +1,7 @@
 # libarchive
 
 ## Module declaration
-```xojo
+```realbasic
  Module libarchive
 ```
 

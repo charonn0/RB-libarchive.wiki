@@ -3,7 +3,7 @@ These examples demonstrate how to create zip archives, but any type of archive s
 
 ## Basic archiving
 This example creates an archive file from a directory tree.
-```xojo
+```realbasic
   Dim src As FolderItem = SelectFolder()
   Dim dst As FolderItem = GetSaveFolderItem(ArchiveFileTypes.Zip, src.Name + ".zip")
   Dim writer As libarchive.ArchiveWriter = libarchive.CreateArchive(dst, libarchive.ArchiveType.Zip)
@@ -11,7 +11,7 @@ This example creates an archive file from a directory tree.
 ```
 
 This example creates an archive from a directory tree and writes the output to a `Writeable` object.
-```xojo
+```realbasic
   Dim src As FolderItem = SelectFolder()
   Dim dst As FolderItem = GetSaveFolderItem(ArchiveFileTypes.Zip, src.Name + ".zip")
   ' dststream could be any kind of Writeable object
@@ -21,7 +21,7 @@ This example creates an archive from a directory tree and writes the output to a
 ```
 
 This example creates an in-memory archive from a directory tree.
-```xojo
+```realbasic
   Dim src As FolderItem = SelectFolder()
   Dim dst As New MemoryBlock(0)
   Dim writer As libarchive.ArchiveWriter = libarchive.CreateArchive(dst, libarchive.ArchiveType.Zip)
@@ -31,7 +31,7 @@ This example creates an in-memory archive from a directory tree.
 ## Archive using an `ArchiveWriter` object
 This example creates an archive using the `ArchiveWriter` class directly. You can create an `ArchiveWriter` in a file, `Writeable` object, or `MemoryBlock`.
 
-```xojo
+```realbasic
   Dim output As FolderItem = GetSaveFolderItem(ArchiveFileTypes.Zip, "output.zip")
   ' output could be a MemoryBlock or a Writeable object instead of a FolderItem
   Dim writer As libarchive.ArchiveWriter = libarchive.CreateArchive(output, libarchive.ArchiveType.Zip)

@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).CompressionLevel
 
 ## Property declaration
-```xojo
+```realbasic
  Dim CompressionLevel As Int32
 ```
 

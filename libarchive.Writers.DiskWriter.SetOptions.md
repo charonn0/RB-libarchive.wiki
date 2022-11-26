@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).[DiskWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers.DiskWriter).SetOptions
 
 ## Method Signature
-```xojo
+```realbasic
  Function SetOptions(OptionMask As Int32) As Boolean
 ```
 

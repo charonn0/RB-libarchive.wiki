@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).ModificationDate
 
 ## Property declaration
-```xojo
+```realbasic
  Dim ModificationDate As Date
 ```
 

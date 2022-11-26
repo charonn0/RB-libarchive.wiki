@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).CreateAsArchive
 
 ## Method Signature
-```xojo
+```realbasic
  Function CreateAsArchive(Extends Archive As FolderItem, Archivist As libarchive.ArchiveType = libarchive.ArchiveType.All) As libarchive.ArchiveWriter
 ```
 
@@ -20,7 +20,7 @@ Constructs a generic `ArchiveWriter`. If the `ArchiveType` is not specified then
 ### Calling syntax
 This is a [class extension method](https://documentation.xojo.com/api/language/extends.html#extends). It gets called on an instance of `FolderItem`, for example:
 
-```xojo
+```realbasic
   Dim f As FolderItem = SpecialFolder.Desktop.Child("archive.zip")
   Dim writer As libarchive.ArchiveWriter = f.CreateAsArchive()
 ```

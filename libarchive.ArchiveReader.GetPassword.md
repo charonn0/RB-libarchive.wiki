@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).GetPassword
 
 ## Event Signature
-```xojo
+```realbasic
  Event Function GetPassword(ByRef ArchivePassword As String) As Boolean
 ```
 

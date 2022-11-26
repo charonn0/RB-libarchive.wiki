@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).SetFormat
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub SetFormat(ArchiveType As libarchive.ArchiveType)
 ```
 

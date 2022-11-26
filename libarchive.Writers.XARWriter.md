@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).XarWriter
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class XarWriter
  Inherits libarchive.ArchiveWriter
 ```

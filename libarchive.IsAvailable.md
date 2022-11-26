@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).IsAvailable
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function IsAvailable() As Boolean
 ```
 

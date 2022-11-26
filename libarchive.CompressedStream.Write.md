@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).Write
 
 ## Method Signature
-```xojo 
+```realbasic 
  Sub Write(Text As String) Implements Writeable.Write
 ```
 

@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Writers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Writers).ISO9660Writer
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class ISO9660Writer
  Inherits libarchive.ArchiveWriter
 ```

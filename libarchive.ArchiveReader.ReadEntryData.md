@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).ReadEntryData
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function ReadEntryData(WriteTo As Int32) As Boolean
  Protected Function ReadEntryData(WriteTo As Writeable) As Boolean
 ```

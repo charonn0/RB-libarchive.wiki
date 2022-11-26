@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).ReadArchive
 
 ## Method Signatures
-```xojo
+```realbasic
  Protected Function ReadArchive(ArchiveFile As FolderItem, ExtractTo As FolderItem) As libarchive.ArchiveEntry()
  Protected Function ReadArchive(Archive As libarchive.ArchiveReader, ExtractTo As FolderItem) As libarchive.ArchiveEntry()
 ```

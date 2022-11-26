@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).CabinetReader
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class CabinetReader
  Inherits libarchive.ArchiveReader
 ```

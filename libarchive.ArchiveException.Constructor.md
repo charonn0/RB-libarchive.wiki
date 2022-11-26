@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveException](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveException).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  Sub Constructor(Archive As libarchive.Archive)
  Sub Constructor(Entry As libarchive.ArchiveEntry)
  Sub Constructor(Stream As MemoryStream)

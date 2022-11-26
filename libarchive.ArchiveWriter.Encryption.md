@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).Encryption
 
 ## Property declaration
-```xojo
+```realbasic
  Dim Encryption As libarchive.EncryptionType
 ```
 

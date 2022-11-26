@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).Constructor
 
 ## Method Signatures
-```xojo
+```realbasic
  // General purpose constructors
  Sub Constructor(Source As MemoryBlock,  Compressor As libarchive.CompressionType, CompressionLevel As Integer = 6)
  Sub Constructor(Source As BinaryStream, Compressor As libarchive.CompressionType, CompressionLevel As Integer = 6)
@@ -46,7 +46,7 @@ To use the protected constructors create a custom subclass of `CompressedStream`
 ## Example
 This example creates a CompressedStream from a zero-length MemoryBlock and writes(compresses) as string into it, then it creates a second CompressedStream for reading the compressed string:
 
-```xojo
+```realbasic
   Dim data As New MemoryBlock(0)
   Dim stream As New libarchive.CompressedStream(data, libarchive.CompressionType.GZip)
   stream.Write("Hello, world!")

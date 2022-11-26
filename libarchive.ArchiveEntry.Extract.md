@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveEntry](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveEntry).Extract
 
 ## Method Signature
-```xojo
+```realbasic
  Function Extract(Output As FolderItem, Flags As Int32) As Boolean
 ```
 

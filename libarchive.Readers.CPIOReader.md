@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Readers](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Readers).CPIOReader
 
 ## Class Declaration
-```xojo
+```realbasic
  Protected Class CPIOReader
  Inherits libarchive.ArchiveReader
 ```

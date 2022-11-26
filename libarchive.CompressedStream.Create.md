@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream).Create
 
 ## Method Signatures
-```xojo
+```realbasic
  Shared Function Create(Output As FolderItem, Compressor As libarchive.CompressionType, CompressionLevel As UInt32 = 6) As libarchive.CompressedStream
  Shared Function Create(Output As Writeable,  Compressor As libarchive.CompressionType, CompressionLevel As UInt32 = 6) As libarchive.CompressedStream
 ```
@@ -22,7 +22,7 @@ Creates a new compressed stream for writing. Compressed data will be written to 
 ## Example
 This example demonstrates how to use the `CompressedStream.Open` and `CompressedStream.Create` shared methods to read and write a gzip-compressed text file on the user's desktop.
 
-```xojo
+```realbasic
   Dim outfile As FolderItem = SpecialFolder.Desktop.Child("hello.txt.gz")
   Dim gzipstream As libarchive.CompressedStream
   

@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).SkipEntryData
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Function SkipEntryData() As Boolean
 ```
 

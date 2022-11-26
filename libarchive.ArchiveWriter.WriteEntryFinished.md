@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveWriter](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveWriter).WriteEntryFinished
 
 ## Method Signature
-```xojo
+```realbasic
  Protected Sub WriteEntryFinished()
 ```
 

@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[Archive](https://github.com/charonn0/RB-libarchive/wiki/libarchive.Archive).FormatVariant
 
 ## Property declaration
-```xojo
+```realbasic
  Dim FormatVariant As Int32
 ```
 

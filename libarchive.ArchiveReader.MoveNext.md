@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).MoveNext
 
 ## Method Signatures
-```xojo
+```realbasic
  Function MoveNext(WriteTo As Writeable) As Boolean
  Function MoveNext(WriteTo As Int32) As Boolean
 ```

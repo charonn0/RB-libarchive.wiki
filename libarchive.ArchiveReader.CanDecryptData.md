@@ -1,7 +1,7 @@
 # [libarchive](https://github.com/charonn0/RB-libarchive/wiki/libarchive).[ArchiveReader](https://github.com/charonn0/RB-libarchive/wiki/libarchive.ArchiveReader).CanDecryptData
 
 ## Property declaration
-```xojo
+```realbasic
  Dim CanDecryptData As Boolean
 ```
 
