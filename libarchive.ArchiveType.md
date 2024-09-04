@@ -37,7 +37,7 @@ Used in to indicate an archive's format.
 |MTree|Read/Write|MTree directory listing archive.|
 |RAR|Read only|RAR4 and RAR5 archives.|
 |RAR5|Read only|RAR5 archives only.|
-|Raw|Read/Write|A pseudo-archive that allows us to read and write compressed data streams as if they were an archive with a single unnamed entry. The CompressedStream class is an abstraction of the `Raw` archive type.|
+|Raw|Read/Write|A pseudo-archive that allows us to read and write compressed data streams as if they were an archive with a single unnamed entry. The [CompressedStream](https://github.com/charonn0/RB-libarchive/wiki/libarchive.CompressedStream) class is an abstraction of the `Raw` archive type.|
 |SevenZip|Read/Write|7-Zip archive.|
 |Shar|Write only|Shell archive. Such archives are valid Bourne-like Shell scripts which can be executed directly.|
 |TAR|Read/Write|Tape archive (and variants, such as USTAR.)|
